@@ -48,14 +48,33 @@ const createAlbum = async (req, res) => {
     });
 }
 
-const getAllMusics = async (req, res) => {
-    const musics = await musicModel.find().limit(2).populate('artist','username uri');
+// const getAllMusics = async (req, res) => {
+//     const musics = await musicModel.find().limit(2).populate('artist','username uri');
 
-    return res.status(200).json({
-        message: "Musics fetched successfully",
-        musics: musics
-    });
-}
+//     return res.status(200).json({
+//         message: "Musics fetched successfully",
+//         musics: musics
+//     });
+// }
+
+const getAllMusics = async (req, res) => {
+    try {
+        const musics = await musicModel.find()
+            .sort({ _id: -1 })
+            .populate('artist', 'username uri');
+
+        return res.status(200).json({
+            message: "Musics fetched successfully",
+            musics
+        });
+    } catch (error) {
+        console.error("Error fetching music:", error);
+
+        return res.status(500).json({
+            message: "Failed to fetch music"
+        });
+    }
+};
 
 const getAllAlbums = async (req, res) => {
     const albums = await albumModel.find().populate('artist','username uri').populate('musics','title uri');
