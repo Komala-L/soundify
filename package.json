@@ -1,5 +1,5 @@
 {
-  "name": "spotify-backend",
+  "name": "soundify",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {

@@ -1,4 +1,4 @@
-# 🎵 Spotify — Full-Stack Music Streaming Application
+# 🎵 Soundify — Full-Stack Music Streaming Application
 
 <div align="center">
 
@@ -137,7 +137,7 @@ The backend follows a modular MVC-based architecture with a service layer to sep
 ## 📂 Project Structure
 
 ```text
-spotify-backend/
+soundify-backend/
 │
 ├── frontend/
 │   ├── public/
@@ -185,7 +185,7 @@ spotify-backend/
 │   └── app.js
 │
 ├── postman/
-│   └── spotify-backend-api.postman_collection.json
+│   └── soundify.postman_collection.json
 ├── server.js
 ├── package.json
 ├── package-lock.json
@@ -270,8 +270,8 @@ erDiagram
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Komala-L/spotify-backend.git
-cd spotify-backend
+git clone https://github.com/Komala-L/soundify.git
+cd soundify
 ```
 
 ### 2. Install Backend Dependencies
@@ -289,7 +289,7 @@ Create a `.env` file in the root directory:
 ```env
 PORT=3000
 
-MONGODB_URI=mongodb://localhost:27017/spotify-backend
+MONGODB_URI=mongodb://localhost:27017/soundify
 
 JWT_SECRET=your_strong_jwt_secret
 
@@ -374,7 +374,7 @@ http://localhost:3000/api
 
 The Postman collection is available at:
 
-`postman/spotify-backend-api.postman_collection.json`
+`postman/soundify.postman_collection.json`
 
 Import the collection into Postman to test the backend endpoints.
 
