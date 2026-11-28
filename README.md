@@ -2,12 +2,6 @@
 
 <div align="center">
 
-![Spotify Banner](https://coresg-normal.trae.ai/api/v1/text_to_image?prompt=A%20professional%20banner%20for%20a%20Spotify%20inspired%20full%20stack%20music%20streaming%20application%20with%20music%20notes%2C%20sound%20waves%2C%20modern%20tech%20elements%20in%20dark%20theme%20and%20Spotify%20green%20accent&image_size=landscape_16_9)
-
-</div>
-
-<div align="center">
-
 [![Node.js](https://img.shields.io/badge/Node.js-v20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express.js-v5-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
